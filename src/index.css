@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+
+
+
+body {
+   font-family: "Poppins", sans-serif;
+  @apply bg-[#f9f9f9] text-gray-900 transition-colors duration-300;
+}
+
+
+html.dark body {
+  @apply bg-gray-900 text-gray-100;
+}
+
+.active{
+   background-color: #e60076;
+   color: #fff;
+   box-shadow: 0 10px 20px -8px hsla(308, 90%, 55%, 0.5);
+ .active-icon{
+  transform: rotate(25deg) scale(1.2);
+  transition: all 0.3s ease-in-out;
+ }
+
+}
+
+
+.scale-up{
+  transform: scale(1);
+  transition: all 0.3s ease-in-out;
+}
+
+
+.scale-up:hover{
+  transform: scale(1.05);
+
+}
+
+.fade-in{
+  animation: fadeIn 0.5s ease-in-out forwards;
+} 
+
+
+@keyframes fadeIn {
+  from {
+    transform: translateX(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 10px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+  }
+  .dark .custom-scrollbar::-webkit-scrollbar-track {
+    background: #374151;
+  }
+  .dark .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #6b7280;
+  }
+  .dark .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #9ca3af;
+  }
